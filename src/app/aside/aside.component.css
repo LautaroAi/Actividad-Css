@@ -1,0 +1,9 @@
+aside{
+    float: left;
+    width: calc(20% - 20px);
+    min-height: 500px;
+    background-color: orange;
+    padding: 10px;
+    /*Para rellenar el espacio faltante*/
+    padding-bottom: 70px;
+}

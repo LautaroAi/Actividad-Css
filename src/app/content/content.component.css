@@ -1,0 +1,7 @@
+#content{
+    float: left;
+    width: calc(80% - 80px);
+    min-height: 500px;
+    background-color: green;
+    padding: 40px;
+}

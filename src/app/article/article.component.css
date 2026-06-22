@@ -1,0 +1,18 @@
+.article{
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Cada artículo nuevo es un componente independiente, por ello no aplica como queremos los estilos al primer artículo
+.article:first-child{
+    float: left;      --> resulta innecesario ya que #content lo engloba
+    border-top: 1px solid #eee;
+}
+*/
+
+.article h2{
+    font-size: 25px;
+}
